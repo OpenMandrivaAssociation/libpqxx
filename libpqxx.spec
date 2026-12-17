@@ -19,7 +19,6 @@ BuildRequires:	make
 BuildRequires:  doxygen
 BuildRequires:  xmlto
 BuildRequires:	postgresql-devel
-BuildRequires:	pkgconfig(python2)
 
 %description
 This library works on top of the C-level API library, libpq. You will need
